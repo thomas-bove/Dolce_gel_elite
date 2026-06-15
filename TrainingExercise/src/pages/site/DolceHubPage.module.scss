@@ -1,0 +1,30 @@
+@use '../../styles/settings' as s;
+@use '../../styles/pages' as *;
+
+.hero {
+  @extend .pageHero;
+}
+
+.heroInner {
+  @extend .pageHeroInner;
+}
+
+.eyebrow {
+  @extend .eyebrow;
+}
+
+.heading {
+  @extend .heroH1Xl;
+}
+
+.body {
+  @extend .heroBody;
+}
+
+.grid {
+  @extend .categoryGrid;
+}
+
+.gridInner {
+  @extend .categoryGridInner;
+}

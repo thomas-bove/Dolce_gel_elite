@@ -1,0 +1,157 @@
+@use '../../styles/settings' as s;
+@use '../../styles/pages' as *;
+
+// ── Stati loading / error ─────────────────────────────────
+.loading {
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: color-mix(in srgb, var(--cocoa) 60%, transparent);
+}
+
+.notFound {
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-left: s.$space-6;
+  padding-right: s.$space-6;
+}
+
+.notFoundHeading {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(2.25rem, 5vw, 3rem);
+  color: var(--cocoa);
+  font-weight: 400;
+}
+
+.notFoundLink {
+  @include s.link-underline;
+  @include s.eyebrow;
+  display: inline-block;
+  margin-top: s.$space-8;
+  text-decoration: none;
+  color: var(--cocoa-light);
+}
+
+// ── Pagina prodotto ───────────────────────────────────────
+.productSection {
+  position: relative;
+  padding-top: 10rem;
+  padding-bottom: s.$space-20;
+  background-color: var(--cream);
+  overflow: hidden;
+}
+
+.productInner {
+  @extend .inner;
+  display: grid;
+  gap: s.$space-12;
+  align-items: start;
+
+  @include s.lg {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+// ── Foto ──────────────────────────────────────────────────
+.productImg {
+  @include s.img-zoom;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background-color: color-mix(in srgb, var(--cream-dark) 30%, var(--cream));
+
+  img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+}
+
+// ── Testo ─────────────────────────────────────────────────
+.breadcrumbLink {
+  @include s.link-underline;
+  @include s.eyebrow;
+  text-decoration: none;
+  color: var(--cocoa-light);
+}
+
+.productName {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(3rem, 6vw, 4.5rem);
+  margin-top: s.$space-6;
+  line-height: 0.95;
+  font-weight: 400;
+}
+
+.productPrice {
+  margin-top: s.$space-6;
+  font-family: s.$font-serif;
+  font-size: 1.5rem;
+  color: var(--cocoa-light);
+}
+
+.productDesc {
+  margin-top: s.$space-8;
+  color: color-mix(in srgb, var(--cocoa) 80%, transparent);
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+
+.productMeta {
+  margin-top: s.$space-8;
+  display: flex;
+  flex-direction: column;
+  gap: s.$space-6;
+}
+
+.metaLabel {
+  @include s.eyebrow;
+}
+
+.metaText {
+  margin-top: s.$space-3;
+  color: color-mix(in srgb, var(--cocoa) 80%, transparent);
+  line-height: 1.6;
+}
+
+.metaTextSmall {
+  margin-top: s.$space-3;
+  font-size: 0.875rem;
+  color: color-mix(in srgb, var(--cocoa) 70%, transparent);
+}
+
+.badges {
+  margin-top: s.$space-10;
+  display: flex;
+  flex-wrap: wrap;
+  gap: s.$space-3;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--cocoa) 60%, transparent);
+}
+
+.badge {
+  border: 1px solid var(--color-border);
+  padding: s.$space-1 s.$space-3;
+}
+
+.badgeDanger {
+  border: 1px solid color-mix(in srgb, var(--destructive) 40%, transparent);
+  color: var(--destructive);
+  padding: s.$space-1 s.$space-3;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.ctaBtn {
+  @extend .btnPrimary;
+  margin-top: s.$space-12;
+}

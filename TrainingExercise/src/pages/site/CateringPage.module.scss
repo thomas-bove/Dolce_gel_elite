@@ -1,0 +1,121 @@
+@use '../../styles/settings' as s;
+
+.hero {
+  position: relative;
+  display: flex;
+  min-height: 85vh;
+  align-items: center;
+  overflow: hidden;
+  background-color: var(--cocoa);
+  padding-bottom: s.$space-24;
+  padding-top: 7rem;
+  color: #fdfbeb;
+}
+
+.heroBgImg {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  opacity: 0.35;
+}
+
+.heroBgGrad {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    var(--cocoa),
+    color-mix(in srgb, var(--cocoa) 75%, transparent),
+    color-mix(in srgb, var(--cocoa) 40%, transparent)
+  );
+}
+
+.heroInner {
+  position: relative;
+  margin: 0 auto;
+  max-width: s.$bp-2xl;
+  width: 100%;
+  padding-left: s.$space-6;
+  padding-right: s.$space-6;
+
+  @include s.lg {
+    padding-left: s.$space-10;
+    padding-right: s.$space-10;
+  }
+}
+
+.heroContent {
+  max-width: 42rem;
+}
+
+.eyebrow {
+  font-family: s.$font-sans;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, #fdfbeb 90%, transparent);
+}
+
+.heading {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(3rem, 8vw, 4.5rem);
+  margin-top: s.$space-6;
+  color: #fdfbeb;
+  line-height: 1.05;
+  font-weight: 400;
+
+  @include s.sm {
+    font-size: clamp(3.75rem, 8vw, 5rem);
+  }
+  @include s.lg {
+    font-size: clamp(4rem, 8vw, 5.5rem);
+  }
+}
+
+.body {
+  margin-top: s.$space-8;
+  color: color-mix(in srgb, #fdfbeb 85%, transparent);
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.tags {
+  margin-top: s.$space-10;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: s.$space-6;
+  color: color-mix(in srgb, #fdfbeb 90%, transparent);
+  font-size: 0.875rem;
+
+  @include s.sm {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.tag {
+  border-top: 1px solid color-mix(in srgb, #fdfbeb 35%, transparent);
+  padding-top: s.$space-3;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: s.$space-3;
+  margin-top: s.$space-12;
+  background-color: var(--gold);
+  color: var(--cocoa);
+  padding: s.$space-4 s.$space-8;
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    background-color: var(--cream);
+  }
+}

@@ -1,0 +1,9 @@
+@use '../../styles/settings' as s;
+
+.pattern {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+}

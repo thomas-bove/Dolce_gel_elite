@@ -1,0 +1,78 @@
+@use '../../styles/settings' as s;
+@use '../../styles/pages' as *;
+
+.hero {
+  @extend .pageHero;
+}
+.heroInner {
+  @extend .pageHeroInner;
+}
+
+.breadcrumb {
+  @extend .breadcrumb;
+}
+.breadcrumbLink {
+  @extend .breadcrumbLink;
+}
+.breadcrumbSpan {
+  @include s.eyebrow;
+  margin-left: s.$space-2;
+}
+
+.heading {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(3.75rem, 10vw, 8rem);
+  margin-top: s.$space-6;
+  line-height: 0.95;
+  font-weight: 400;
+}
+
+.body {
+  margin-top: s.$space-8;
+  max-width: 42rem;
+  color: color-mix(in srgb, var(--cocoa) 70%, transparent);
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.productsSection {
+  background-color: var(--cream);
+}
+
+.productsInner {
+  margin: 0 auto;
+  max-width: 56rem;
+  padding-left: s.$space-6;
+  padding-right: s.$space-6;
+
+  @include s.lg {
+    padding-left: s.$space-10;
+    padding-right: s.$space-10;
+  }
+}
+
+.notFound {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: s.$space-10;
+}
+
+.notFoundHeading {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(2.25rem, 5vw, 3rem);
+  font-weight: 400;
+}
+
+.notFoundLink {
+  @include s.link-underline;
+  @include s.eyebrow;
+  display: inline-block;
+  margin-top: s.$space-6;
+  text-decoration: none;
+  color: var(--cocoa-light);
+}

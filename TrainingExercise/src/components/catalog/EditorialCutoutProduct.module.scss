@@ -1,0 +1,126 @@
+@use '../../styles/settings' as s;
+
+.article {
+  display: grid;
+  align-items: center;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid color-mix(in srgb, var(--border) 50%, transparent);
+  scroll-margin-top: 7rem;
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  @include s.md {
+    grid-template-columns: 1fr 1fr;
+    gap: s.$space-10;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+  }
+
+  @include s.lg {
+    gap: s.$space-16;
+  }
+}
+
+.imageCol {
+  display: flex;
+  justify-content: center;
+
+  &--right {
+    @include s.md {
+      order: 2;
+    }
+  }
+}
+
+.imageFrame {
+  position: relative;
+  display: flex;
+  aspect-ratio: 1;
+  width: 100%;
+  max-width: 32rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.image {
+  max-height: min(100%, 420px);
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  padding: s.$space-6;
+  transition: transform 0.7s ease;
+  filter: drop-shadow(0 22px 42px rgba(56, 32, 12, 0.22));
+
+  @include s.md {
+    padding: s.$space-10;
+  }
+}
+
+.textCol {
+  padding-left: 0.25rem;
+  padding-right: 0.25rem;
+
+  &--left {
+    @include s.md {
+      order: 1;
+    }
+  }
+}
+
+.title {
+  font-family: s.$font-serif;
+  font-size: clamp(1.875rem, 4vw, 3rem);
+  color: var(--cocoa);
+  line-height: 1.08;
+  font-weight: 400;
+
+  @include s.md {
+    font-size: clamp(2.25rem, 4vw, 3rem);
+  }
+}
+
+.desc {
+  margin-top: s.$space-5;
+  color: color-mix(in srgb, var(--cocoa) 75%, transparent);
+  font-size: 1rem;
+  line-height: 1.5;
+  max-width: 36rem;
+
+  @include s.md {
+    margin-top: s.$space-6;
+    font-size: 1.125rem;
+  }
+}
+
+.ingredients {
+  margin-top: s.$space-5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0;
+  list-style: none;
+  padding: 0;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--cocoa) 50%, transparent);
+
+  @include s.md {
+    font-size: 11px;
+    margin-top: s.$space-6;
+  }
+}
+
+.ingredientItem {
+  display: inline-flex;
+  align-items: baseline;
+}
+
+.ingredientSep {
+  color: var(--gold);
+  user-select: none;
+}

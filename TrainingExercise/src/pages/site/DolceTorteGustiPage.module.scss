@@ -1,0 +1,119 @@
+@use '../../styles/settings' as s;
+@use '../../styles/pages' as *;
+
+.hero {
+  @extend .pageHero;
+}
+.heroInner {
+  @extend .pageHeroInner;
+}
+
+.breadcrumb {
+  @extend .breadcrumb;
+}
+.breadcrumbLink {
+  @extend .breadcrumbLink;
+}
+.breadcrumbSpan {
+  @include s.eyebrow;
+  margin-left: s.$space-2;
+}
+
+.heading {
+  @extend .heroH1Xl;
+}
+.body {
+  @extend .heroBody;
+}
+
+.flavoursGrid {
+  padding-top: s.$space-20;
+  padding-bottom: s.$space-20;
+  background-color: var(--cream);
+}
+
+.flavoursGridInner {
+  margin: 0 auto;
+  max-width: s.$bp-2xl;
+  padding-left: s.$space-6;
+  padding-right: s.$space-6;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: s.$space-10 s.$space-16;
+
+  @include s.sm {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  @include s.lg {
+    grid-template-columns: repeat(3, 1fr);
+    padding-left: s.$space-10;
+    padding-right: s.$space-10;
+  }
+}
+
+.flavourArticle {
+  @include s.img-zoom;
+}
+
+.flavourImg {
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  width: 100%;
+
+  img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+}
+
+.flavourName {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: 1.875rem;
+  margin-top: s.$space-5;
+  font-weight: 400;
+}
+
+.flavourDesc {
+  margin-top: s.$space-2;
+  font-size: 0.875rem;
+  color: color-mix(in srgb, var(--cocoa) 70%, transparent);
+  line-height: 1.6;
+}
+
+.ctaSection {
+  padding-top: s.$space-24;
+  padding-bottom: s.$space-24;
+  background-color: color-mix(in srgb, var(--cream-dark) 40%, var(--cream));
+  position: relative;
+  overflow: hidden;
+}
+
+.ctaInner {
+  position: relative;
+  z-index: 10;
+  margin: 0 auto;
+  max-width: 50rem;
+  padding-left: s.$space-6;
+  padding-right: s.$space-6;
+  text-align: center;
+
+  @include s.lg {
+    padding-left: s.$space-10;
+    padding-right: s.$space-10;
+  }
+}
+
+.disclaimer {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(1.5rem, 3vw, 1.875rem);
+  line-height: 1.5;
+  color: var(--cocoa);
+}
+
+.cta {
+  @extend .btnPrimary;
+  margin-top: s.$space-10;
+}

@@ -1,0 +1,12 @@
+@use '../../styles/settings' as s;
+
+.pattern {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  background-size: clamp(360px, 52vw, 680px) auto;
+  background-repeat: repeat;
+  background-position: center 34%;
+  filter: sepia(0.22) saturate(0.14) brightness(1.06) contrast(0.92)
+    hue-rotate(-4deg);
+}

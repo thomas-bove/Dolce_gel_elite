@@ -1,0 +1,105 @@
+@use '../../styles/settings' as s;
+
+.article {
+  display: grid;
+  align-items: center;
+  padding-top: s.$space-20;
+  padding-bottom: s.$space-20;
+  border-bottom: 1px solid color-mix(in srgb, var(--border) 40%, transparent);
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  @include s.md {
+    grid-template-columns: repeat(12, 1fr);
+    gap: s.$space-10;
+    padding-top: s.$space-24;
+    padding-bottom: s.$space-24;
+  }
+
+  @include s.lg {
+    gap: s.$space-16;
+  }
+}
+
+.imageCol {
+  @include s.md {
+    grid-column: span 7;
+  }
+
+  &--right {
+    @include s.md {
+      order: 2;
+    }
+  }
+}
+
+.imageFrame {
+  @include s.img-zoom;
+  border: 1px solid var(--color-border);
+  background-color: color-mix(in srgb, var(--cream-dark) 15%, var(--cream));
+  aspect-ratio: 4 / 5;
+  width: 100%;
+  max-height: 85vh;
+
+  @include s.md {
+    max-height: 720px;
+  }
+
+  img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+}
+
+.textCol {
+  @include s.md {
+    grid-column: span 5;
+  }
+
+  &--left {
+    @include s.md {
+      order: 1;
+    }
+  }
+}
+
+.eyebrow {
+  @include s.eyebrow;
+}
+
+.title {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(2.25rem, 5vw, 3.75rem);
+  margin-top: s.$space-4;
+  line-height: 1.05;
+  color: var(--cocoa);
+  font-weight: 400;
+}
+
+.desc {
+  margin-top: s.$space-8;
+  color: color-mix(in srgb, var(--cocoa) 75%, transparent);
+  font-size: 1.125rem;
+  line-height: 1.7;
+
+  @include s.md {
+    font-size: 1.25rem;
+  }
+}
+
+.cta {
+  @include s.link-underline;
+  margin-top: s.$space-8;
+  display: inline-flex;
+  align-items: center;
+  gap: s.$space-2;
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--cocoa);
+  text-decoration: none;
+}

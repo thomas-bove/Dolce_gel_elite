@@ -1,0 +1,255 @@
+@use '../../styles/settings' as s;
+@use '../../styles/pages' as *;
+
+.hero {
+  padding-top: 10rem;
+  padding-bottom: s.$space-16;
+  background-color: var(--cream);
+}
+
+.heroInner {
+  @extend .innerNarrow;
+}
+
+.eyebrow {
+  @include s.eyebrow;
+}
+
+.heading {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(3.75rem, 10vw, 8rem);
+  margin-top: s.$space-6;
+  line-height: 0.95;
+  font-weight: 400;
+}
+
+.body {
+  margin-top: s.$space-8;
+  max-width: 36rem;
+  color: color-mix(in srgb, var(--cocoa) 70%, transparent);
+  font-size: 1.125rem;
+}
+
+// ── Form + aside ──────────────────────────────────────────
+.formSection {
+  padding-top: s.$space-16;
+  padding-bottom: s.$space-16;
+}
+
+.formInner {
+  @extend .innerNarrow;
+  display: grid;
+  gap: s.$space-16;
+
+  @include s.lg {
+    grid-template-columns: 1fr 360px;
+  }
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: s.$space-8;
+}
+
+.field {
+  display: block;
+}
+
+.fieldLabel {
+  @include s.eyebrow;
+}
+
+.fieldInput {
+  margin-top: s.$space-3;
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--color-border);
+  outline: none;
+  padding: s.$space-3 0;
+  color: var(--cocoa);
+  font-family: s.$font-sans;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+
+  &::placeholder {
+    color: color-mix(in srgb, var(--cocoa) 40%, transparent);
+  }
+  &:focus {
+    border-bottom-color: var(--cocoa);
+  }
+}
+
+.fieldTextarea {
+  margin-top: s.$space-3;
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--color-border);
+  outline: none;
+  padding: s.$space-3 0;
+  color: var(--cocoa);
+  font-family: s.$font-sans;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+  resize: none;
+
+  &::placeholder {
+    color: color-mix(in srgb, var(--cocoa) 40%, transparent);
+  }
+  &:focus {
+    border-bottom-color: var(--cocoa);
+  }
+}
+
+.submitBtn {
+  @extend .btnPrimary;
+}
+
+// ── Aside ─────────────────────────────────────────────────
+.aside {
+  display: flex;
+  flex-direction: column;
+  gap: s.$space-10;
+  border-left: 1px solid var(--color-border);
+  padding-left: s.$space-10;
+}
+
+.socialCard {
+  border-radius: 1rem;
+  background-color: var(--cocoa);
+  padding: s.$space-8 s.$space-6 s.$space-8;
+  color: #fdfbeb;
+  box-shadow: 0 20px 50px rgba(5, 3, 4, 0.18);
+}
+
+.socialCardLabel {
+  font-family: s.$font-sans;
+  font-size: 10px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.32em;
+  color: color-mix(in srgb, #fdfbeb 55%, transparent);
+}
+
+.socialList {
+  margin-top: s.$space-6;
+  list-style: none;
+  padding: 0;
+  margin-bottom: 0;
+  display: flex;
+  flex-direction: column;
+  divide-color: color-mix(in srgb, #fdfbeb 10%, transparent);
+}
+
+.socialRow {
+  display: flex;
+  align-items: center;
+  gap: s.$space-4;
+  padding: s.$space-4 0;
+  text-decoration: none;
+  transition: color 0.3s ease;
+
+  &:first-child {
+    padding-top: 0;
+  }
+  &:last-child {
+    padding-bottom: 0;
+  }
+  &:not(:last-child) {
+    border-bottom: 1px solid color-mix(in srgb, #fdfbeb 10%, transparent);
+  }
+}
+
+.socialIcon {
+  display: flex;
+  height: 2.75rem;
+  width: 2.75rem;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid color-mix(in srgb, #fdfbeb 30%, transparent);
+  color: #fdfbeb;
+  transition:
+    border-color 0.3s ease,
+    color 0.3s ease;
+
+  .socialRow:hover & {
+    border-color: color-mix(in srgb, var(--gold) 45%, transparent);
+    color: var(--gold);
+  }
+}
+
+.socialLabel {
+  font-size: 15px;
+  line-height: 1.3;
+  color: color-mix(in srgb, #fdfbeb 95%, transparent);
+
+  .socialRow:hover & {
+    color: #fdfbeb;
+  }
+}
+
+.infoBlock {
+  display: flex;
+  flex-direction: column;
+  gap: s.$space-1;
+}
+
+.infoLabel {
+  @include s.eyebrow;
+}
+
+.infoLink {
+  @include s.link-underline;
+  margin-top: s.$space-3;
+  display: inline-flex;
+  align-items: center;
+  gap: s.$space-3;
+  color: var(--cocoa);
+  text-decoration: none;
+}
+
+.whatsappBtn {
+  margin-top: s.$space-3;
+  display: inline-flex;
+  align-items: center;
+  gap: s.$space-3;
+  background-color: var(--olive);
+  color: #fdfbeb;
+  padding: s.$space-3 s.$space-5;
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+
+  &:hover {
+    opacity: 0.9;
+  }
+}
+
+// ── Mappa ─────────────────────────────────────────────────
+.mapSection {
+  padding-top: s.$space-16;
+  padding-bottom: s.$space-16;
+}
+
+.mapInner {
+  @extend .inner;
+}
+
+.mapFrame {
+  aspect-ratio: 16 / 7;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+
+  iframe {
+    height: 100%;
+    width: 100%;
+    filter: grayscale(1);
+  }
+}

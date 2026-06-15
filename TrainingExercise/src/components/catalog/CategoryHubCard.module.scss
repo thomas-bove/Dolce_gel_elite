@@ -1,0 +1,95 @@
+.card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+
+  &:hover .cardImage {
+    transform: scale(1.03);
+  }
+}
+
+.cardImageWrapper {
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  background-color: var(--card);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+  transition: box-shadow 0.5s ease;
+
+  &:hover {
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  }
+}
+
+.cardImageInner {
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background-color: color-mix(in srgb, var(--cream-dark) 25%, var(--cream));
+}
+
+.cardImage {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.cardMeta {
+  margin-top: 1.5rem;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.cardTitle {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 3vw, 1.875rem);
+  color: var(--cocoa);
+  font-weight: 400;
+}
+
+.cardIndex {
+  font-size: 10px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--cocoa) 50%, transparent);
+  font-variant-numeric: tabular-nums;
+}
+
+.cardDesc {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  color: color-mix(in srgb, var(--cocoa) 70%, transparent);
+  line-height: 1.6;
+  padding-right: 0.5rem;
+}
+
+.cardCta {
+  margin-top: 1.25rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 10px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--cocoa-light);
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 100%;
+    height: 1px;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.5s cubic-bezier(0.7, 0, 0.3, 1);
+  }
+
+  .card:hover &::after {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+}

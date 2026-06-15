@@ -1,0 +1,79 @@
+@use '../../styles/settings' as s;
+@use '../../styles/pages' as *;
+
+.hero {
+  @extend .pageHero;
+}
+.heroInner {
+  @extend .pageHeroInner;
+}
+
+.breadcrumb {
+  @extend .breadcrumb;
+}
+.breadcrumbLink {
+  @extend .breadcrumbLink;
+}
+.breadcrumbSpan {
+  @include s.eyebrow;
+  margin-left: s.$space-2;
+}
+
+.heading {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(3.75rem, 14vw, 9rem);
+  margin-top: s.$space-6;
+  max-width: 64rem;
+  line-height: 0.95;
+  font-weight: 400;
+}
+
+.body {
+  @extend .heroBody;
+}
+.grid {
+  @extend .categoryGrid;
+}
+.gridInner {
+  @extend .categoryGridInner;
+}
+
+.flavoursSection {
+  position: relative;
+  overflow: hidden;
+  background-color: color-mix(in srgb, var(--cream-dark) 40%, var(--cream));
+  padding-top: s.$space-24;
+  padding-bottom: s.$space-24;
+  text-align: center;
+}
+
+.flavoursInner {
+  position: relative;
+  z-index: 10;
+}
+
+.flavoursEyebrow {
+  @extend .eyebrow;
+}
+
+.flavoursHeading {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(2.25rem, 5vw, 3rem);
+  margin-top: s.$space-4;
+  font-weight: 400;
+}
+
+.flavoursBody {
+  margin-top: s.$space-4;
+  max-width: 28rem;
+  margin-left: auto;
+  margin-right: auto;
+  color: color-mix(in srgb, var(--cocoa) 70%, transparent);
+}
+
+.flavoursCta {
+  @extend .btnPrimary;
+  margin-top: s.$space-8;
+}

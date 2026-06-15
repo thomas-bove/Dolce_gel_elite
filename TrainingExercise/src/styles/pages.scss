@@ -1,0 +1,223 @@
+@use './settings' as s;
+
+// ── Sezione hero comune ───────────────────────────────────
+.pageHero {
+  position: relative;
+  padding-top: 10rem;
+  padding-bottom: s.$space-24;
+  background-color: var(--cream);
+  overflow: hidden;
+}
+
+.pageHeroInner {
+  position: relative;
+  z-index: 10;
+  margin: 0 auto;
+  max-width: s.$bp-2xl;
+  padding-left: s.$space-6;
+  padding-right: s.$space-6;
+
+  @include s.lg {
+    padding-left: s.$space-10;
+    padding-right: s.$space-10;
+  }
+}
+
+.pageHeroInnerNarrow {
+  @extend .pageHeroInner;
+  max-width: 1100px;
+}
+
+.pageHeroInnerNarrowCenter {
+  @extend .pageHeroInnerNarrow;
+  text-align: center;
+}
+
+// ── Eyebrow ───────────────────────────────────────────────
+.eyebrow {
+  @include s.eyebrow;
+}
+
+.eyebrowGold {
+  @include s.eyebrow;
+  color: var(--gold);
+}
+
+.eyebrowLight {
+  @include s.eyebrow;
+  color: color-mix(in srgb, #fdfbeb 90%, transparent);
+}
+
+// ── Headings hero ─────────────────────────────────────────
+.heroH1 {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(3.75rem, 10vw, 6rem);
+  margin-top: s.$space-6;
+  max-width: 48rem;
+  line-height: 0.95;
+  font-weight: 400;
+}
+
+.heroH1Xl {
+  @extend .heroH1;
+  font-size: clamp(3.75rem, 12vw, 9rem);
+}
+
+.heroH1Narrow {
+  font-family: s.$font-serif;
+  font-size: clamp(3rem, 8vw, 4.5rem);
+  margin-top: s.$space-6;
+  line-height: 1.05;
+  font-weight: 400;
+}
+
+// ── Body testo ────────────────────────────────────────────
+.heroBody {
+  margin-top: s.$space-8;
+  max-width: 36rem;
+  color: color-mix(in srgb, var(--cocoa) 70%, transparent);
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+
+.heroBodyWide {
+  @extend .heroBody;
+  max-width: 42rem;
+}
+
+// ── CTA button primario ───────────────────────────────────
+.btnPrimary {
+  display: inline-flex;
+  align-items: center;
+  gap: s.$space-3;
+  background-color: var(--cocoa);
+  color: #fdfbeb;
+  padding: s.$space-4 s.$space-8;
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+  border: none;
+  cursor: pointer;
+
+  &:hover {
+    background-color: var(--cocoa-light);
+  }
+}
+
+.btnGold {
+  @extend .btnPrimary;
+  background-color: var(--gold);
+  color: var(--cocoa);
+
+  &:hover {
+    background-color: var(--cream);
+  }
+}
+
+// ── Link underline ────────────────────────────────────────
+.linkUnderline {
+  @include s.link-underline;
+  display: inline-flex;
+  align-items: center;
+  gap: s.$space-3;
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--cocoa);
+}
+
+// ── Sezione griglia categorie ─────────────────────────────
+.categoryGrid {
+  padding-top: s.$space-20;
+  padding-bottom: s.$space-20;
+  background-color: var(--cream);
+}
+
+.categoryGridInner {
+  margin: 0 auto;
+  max-width: s.$bp-2xl;
+  padding-left: s.$space-6;
+  padding-right: s.$space-6;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: s.$space-8;
+
+  @include s.sm {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include s.lg {
+    grid-template-columns: repeat(3, 1fr);
+    padding-left: s.$space-10;
+    padding-right: s.$space-10;
+    gap: s.$space-10;
+  }
+}
+
+// ── Sezione CTA centrata ──────────────────────────────────
+.ctaSection {
+  padding-top: s.$space-32;
+  padding-bottom: s.$space-32;
+  text-align: center;
+}
+
+.ctaSectionDark {
+  @extend .ctaSection;
+  background-color: var(--cocoa);
+  color: #fdfbeb;
+}
+
+.ctaSectionMuted {
+  @extend .ctaSection;
+  background-color: color-mix(in srgb, var(--cream-dark) 40%, var(--cream));
+}
+
+.ctaHeading {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(2.25rem, 5vw, 3rem);
+  font-weight: 400;
+}
+
+// ── Breadcrumb ────────────────────────────────────────────
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: s.$space-2;
+}
+
+.breadcrumbLink {
+  @include s.link-underline;
+  @include s.eyebrow;
+  text-decoration: none;
+  color: var(--cocoa-light);
+}
+
+// ── Inner container standard ──────────────────────────────
+.inner {
+  margin: 0 auto;
+  max-width: s.$bp-2xl;
+  padding-left: s.$space-6;
+  padding-right: s.$space-6;
+
+  @include s.lg {
+    padding-left: s.$space-10;
+    padding-right: s.$space-10;
+  }
+}
+
+.innerNarrow {
+  margin: 0 auto;
+  max-width: 1100px;
+  padding-left: s.$space-6;
+  padding-right: s.$space-6;
+
+  @include s.lg {
+    padding-left: s.$space-10;
+    padding-right: s.$space-10;
+  }
+}

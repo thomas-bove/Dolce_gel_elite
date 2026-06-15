@@ -1,0 +1,356 @@
+{
+  "site": {
+    "nav": {
+      "home": "Home",
+      "chiSiamo": "Chi Siamo",
+      "dolce": "Dolce",
+      "salato": "Salato",
+      "catering": "Catering",
+      "contatti": "Contatti",
+      "doveSiamo": "Dove Siamo",
+      "lavoraConNoi": "Lavora con Noi",
+      "menu": "Menu"
+    },
+    "footer": {
+      "tagline": "Pasticceria artigianale e chocolaterie a Potenza. Dal 2005.",
+      "navigation": "Navigazione",
+      "contatti": "Contatti",
+      "address1": "Via dei Pasticceri 12",
+      "address2": "85100 Potenza, Italia",
+      "phone": "+39 0971 123 456",
+      "email": "info@dolcegelelite.it",
+      "orari": "Orari",
+      "orariWeek": "Lun – Sab · 7:30 — 20:30",
+      "orariSunday": "Domenica · 8:00 — 13:00",
+      "copyright": "Dolcegel Elite",
+      "location": "Potenza · Italia"
+    },
+    "home": {
+      "documentTitle": "Dolcegel Elite — Pasticceria artigianale a Potenza",
+      "hero": {
+        "imgAlt": "Monoporzione chicco caffè con glassa a specchio, Dolcegel Elite",
+        "eyebrow": "Pasticceria · Chocolaterie · Potenza",
+        "body": "Pasticceria artigianale, cake design e catering a Potenza. Dal 2005, una bottega dedicata alla materia e all'eleganza del gesto.",
+        "ctaProducts": "Scopri i prodotti",
+        "ctaContact": "Contattaci",
+        "scroll": "Scroll"
+      },
+      "intro": {
+        "eyebrow": "L'esperienza",
+        "heading1": "Quattro mondi,",
+        "heading2": "un'unica mano.",
+        "body": "Ogni creazione nasce in laboratorio, dalle nostre mani, ogni mattina.",
+        "cta": "Scopri "
+      },
+      "about": {
+        "imgAlt": "Il laboratorio Dolcegel Elite",
+        "eyebrow": "Chi siamo · 2005",
+        "heading1": "Una passione",
+        "heading2": "diventata mestiere.",
+        "body": "Nata nel 2005, Dolcegel Elite è un laboratorio artigianale dove la tradizione pasticcera incontra la creatività. Ogni dolce nasce dalla cura per i dettagli, dalla ricerca della qualità e dal desiderio di trasformare ogni occasione in un ricordo da assaporare.",
+        "sub": "Vent'anni di esperienza, la stessa passione del primo giorno.",
+        "cta": "Scopri la nostra storia "
+      },
+      "cakes": {
+        "eyebrow": "Creazioni",
+        "heading": "Selezione d'autore",
+        "items": {
+          "fondente": {
+            "name": "Fondente",
+            "desc": "Glassa specchio al cacao."
+          },
+          "ametista": {
+            "name": "Ametista",
+            "desc": "Pasta di zucchero scultorea."
+          },
+          "tiramira": {
+            "name": "Tiramira",
+            "desc": "Rivisitazione d'autore."
+          },
+          "pistacchio": {
+            "name": "Pistacchio · Lampone",
+            "desc": "L'equilibrio degli opposti."
+          },
+          "fruttiDiBosco": {
+            "name": "Frutti di Bosco",
+            "desc": "Composta naturale di stagione."
+          }
+        },
+        "sectionTitle": "Le nostre torte",
+        "sectionSub": "Cake design",
+        "ctaAll": "Vedi tutte",
+        "ctaItem": "Scopri questa creazione "
+      },
+      "flavours": {
+        "eyebrow": "I nostri gusti",
+        "heading": "Combinazioni",
+        "body": "Una palette di sapori che si combina, si reinventa, si personalizza.",
+        "note": "Le combinazioni possono essere personalizzate su richiesta.",
+        "cta": "Scopri tutti i gusti "
+      },
+      "reviews": {
+        "eyebrow": "Parole",
+        "heading": "Dette di noi"
+      },
+      "location": {
+        "eyebrow": "Dove siamo",
+        "city": "Potenza,",
+        "region": "Basilicata.",
+        "address1": "Via dei Pasticceri 12",
+        "address2": "85100 Potenza · Italia",
+        "daysWeek": "Lun – Sab",
+        "hoursWeek": "7:30 — 20:30",
+        "daysSunday": "Domenica",
+        "hoursSunday": "8:00 — 13:00",
+        "cta": "Come raggiungerci ",
+        "mapTitle": "Mappa Dolcegel Elite"
+      }
+    },
+    "chiSiamo": {
+      "documentTitle": "Chi Siamo — Dolcegel Elite",
+      "eyebrow": "La nostra storia",
+      "heading1": "Una passione",
+      "heading2": "diventata mestiere.",
+      "body": "Nata nel 2005, Dolcegel Elite è un laboratorio artigianale dove la tradizione pasticcera incontra la creatività. Ogni dolce nasce dalla cura per i dettagli, dalla ricerca della qualità e dal desiderio di trasformare ogni occasione in un ricordo da assaporare.",
+      "sub": "Vent'anni di esperienza, la stessa passione del primo giorno.",
+      "imgAlt": "Il laboratorio Dolcegel Elite",
+      "origin": {
+        "eyebrow": "L'origine",
+        "heading": "Una vocazione di famiglia",
+        "p1": "Tutto è iniziato in una piccola bottega del centro di Potenza, con un forno, un marmo e una ricetta tramandata. Da allora, ogni mattina, l'odore del burro fuso e dello zucchero caramellato apre la giornata.",
+        "p2": "Crediamo che la pasticceria sia un atto di pazienza: lievitazioni lunghe, ingredienti scelti uno per uno, attesa. Nulla viene anticipato, nulla viene compromesso.",
+        "p3": "Vent'anni dopo, le mani sono le stesse. La cura, intatta."
+      },
+      "timeline": {
+        "eyebrow": "Cronologia",
+        "heading": "La nostra storia",
+        "events": {
+          "2005": {
+            "year": "2005",
+            "title": "Apertura del laboratorio",
+            "desc": "Nasce Dolcegel Elite a Potenza, una bottega di famiglia."
+          },
+          "2010": {
+            "year": "2010",
+            "title": "Cake design",
+            "desc": "Inauguriamo l'atelier dedicato alle torte d'autore."
+          },
+          "2015": {
+            "year": "2015",
+            "title": "Catering ed eventi",
+            "desc": "Il servizio si estende a matrimoni, cerimonie e aziende."
+          },
+          "2020": {
+            "year": "2020",
+            "title": "Chocolaterie",
+            "desc": "Apre il reparto dedicato al cioccolato monorigine."
+          },
+          "2025": {
+            "year": "2025",
+            "title": "Vent'anni",
+            "desc": "Due decadi di artigianalità, uno sguardo al futuro."
+          }
+        }
+      },
+      "cta": "Contattaci ",
+      "ctaLabHeading": "Vorreste visitare il laboratorio?"
+    },
+    "contatti": {
+      "documentTitle": "Contatti — Dolcegel Elite",
+      "eyebrow": "Contattaci",
+      "heading": "Parliamoci.",
+      "body": "Per una torta su misura, un evento, o semplicemente per dirci ciao.",
+      "form": {
+        "name": "Nome e cognome",
+        "required": " *",
+        "email": "Email",
+        "phone": "Telefono",
+        "occasion": "Occasione",
+        "occasionPlaceholder": "Es. matrimonio, compleanno...",
+        "message": "Messaggio",
+        "submit": "Invia messaggio",
+        "success": "Grazie · ti risponderemo presto"
+      },
+      "info": {
+        "emailSocial": "Email & social",
+        "emailAddress": "dolcegelelite@gmail.com",
+        "instagram": "@dolcegelelite",
+        "facebook": "Dolcegel Epitaffio Potenza",
+        "phone": "Telefono",
+        "phoneNumber": "+39 0971 123 456",
+        "whatsapp": "WhatsApp",
+        "whatsappCta": "Scrivici su WhatsApp",
+        "map": "Mappa"
+      }
+    },
+    "doveSiamo": {
+      "documentTitle": "Dove Siamo — Dolcegel Elite",
+      "eyebrow": "Dove siamo",
+      "city": "Potenza,",
+      "region": "Basilicata.",
+      "mapTitle": "Mappa Dolcegel Elite",
+      "address": {
+        "label": "Indirizzo",
+        "line1": "Via dei Pasticceri 12",
+        "line2": "85100 Potenza · Italia"
+      },
+      "phone": {
+        "label": "Telefono",
+        "value": "+39 0971 123 456"
+      },
+      "email": {
+        "label": "Email",
+        "value": "info@dolcegelelite.it"
+      },
+      "orari": {
+        "label": "Orari di apertura",
+        "week": "Lun – Sab · 7:30 — 20:30",
+        "sunday": "Domenica · 8:00 — 13:00",
+        "note": "Chiuso il lunedì pomeriggio durante l'estate."
+      }
+    },
+    "lavoraConNoi": {
+      "documentTitle": "Lavora con Noi — Dolcegel Elite",
+      "eyebrow": "Carriere",
+      "heading": "Lavora con noi.",
+      "body": "Cerchiamo persone che condividano la nostra passione per l'artigianalità e la cura del dettaglio.",
+      "form": {
+        "name": "Nome e cognome",
+        "required": " *",
+        "email": "Email",
+        "phone": "Telefono",
+        "cv": "CV (PDF)",
+        "noFile": "Nessun file selezionato",
+        "upload": "Carica",
+        "message": "Messaggio",
+        "submit": "Invia candidatura",
+        "success": "Grazie · candidatura ricevuta"
+      }
+    },
+    "catering": {
+      "documentTitle": "Catering & Eventi — Dolcegel Elite",
+      "eyebrow": "Catering · Eventi",
+      "heading1": "Il vostro evento,",
+      "heading2": "la nostra firma.",
+      "body": "Matrimoni, ricorrenze, eventi aziendali. Curiamo ogni dettaglio, dal buffet alla mise en place, con la stessa attenzione di una creazione unica.",
+      "tags": {
+        "matrimoni": "Matrimoni",
+        "compleanni": "Compleanni",
+        "eventiAziendali": "Eventi aziendali",
+        "cerimonie": "Cerimonie"
+      },
+      "cta": "Richiedi informazioni "
+    },
+    "dolce": {
+      "documentTitle": "Dolce — Dolcegel Elite",
+      "eyebrow": "Sezione · Dolce",
+      "heading1": "La pasticceria,",
+      "heading2": "per categoria.",
+      "body": "Sei mondi distinti, una sola mano. Scegli la categoria per scoprire ogni creazione."
+    },
+    "dolceCategory": {
+      "documentTitleSuffix": " — Dolcegel Elite",
+      "documentTitleFallback": "Dolcegel Elite",
+      "notFound": "Categoria non trovata",
+      "backLink": "Torna a Dolce",
+      "breadcrumbParent": "Dolce →",
+      "showcase": "Vetrina laboratorio",
+      "available": "Disponibili ora",
+      "availableNote": "Alcune creazioni di questa linea sono disponibili in negozio con prezzo e scheda aggiornati.",
+      "priceSuffix": " €",
+      "customHeading": "Vuoi qualcosa di personalizzato?",
+      "customCta": "Contattaci "
+    },
+    "torte": {
+      "documentTitle": "Torte — Dolcegel Elite",
+      "breadcrumbParent": "Dolce →",
+      "heading1": "Torte d'autore,",
+      "heading2": "per ogni occasione.",
+      "body": "Scegli prima l'occasione: ogni sezione raccoglie creazioni dedicate. Poi scorri le proposte e trova la tua torta.",
+      "ctaCreations": "Vedi creazioni",
+      "flavoursHeading": "Per le torte",
+      "flavoursSubheading": "Scopri i gusti",
+      "flavoursBody": "Una palette di sapori che potete combinare per le vostre torte su misura.",
+      "flavoursCta": "Vai ai gusti "
+    },
+    "torteCategory": {
+      "documentTitlePrefix": "Torte ",
+      "documentTitleSuffix": " — Dolcegel Elite",
+      "documentTitleFallback": "Dolcegel Elite",
+      "notFound": "Categoria non trovata",
+      "backLink": "Torna alle torte",
+      "breadcrumbParent": "Torte →",
+      "customHeading": "Ti piace una di queste?",
+      "customBody": "Vieni in negozio o contattaci: la ricreeremo insieme su misura per te.",
+      "customCta": "Contattaci ",
+      "flavoursCta": "Scegli i gusti "
+    },
+    "torteGusti": {
+      "documentTitle": "Gusti per le torte — Dolcegel Elite",
+      "breadcrumb1": "Dolce →",
+      "breadcrumb2": "Torte →",
+      "breadcrumb3": "Gusti",
+      "heading": "I nostri gusti.",
+      "body": "Una palette di sapori che si compone, si reinventa, si personalizza. Ogni gusto è pensato per essere combinato.",
+      "disclaimer": "«I gusti mostrati rappresentano le combinazioni più richieste. Sono possibili anche personalizzazioni e gusti differenti su richiesta.»",
+      "cta": "Richiedi un gusto su misura "
+    },
+    "salato": {
+      "documentTitle": "Salato — Dolcegel Elite",
+      "eyebrow": "Sezione · Salato",
+      "heading1": "Il salato,",
+      "heading2": "con la stessa cura.",
+      "body": "Ricette di Basilicata, materia prima locale. Scegli la categoria per scoprire ogni preparazione."
+    },
+    "salatoCategory": {
+      "documentTitleSuffix": " — Dolcegel Elite",
+      "documentTitleFallback": "Dolcegel Elite",
+      "notFound": "Categoria non trovata",
+      "backLink": "Torna a Salato",
+      "breadcrumbParent": "Salato →"
+    },
+    "notFound": {
+      "documentTitle": "404 — Dolcegel Elite",
+      "code": "404",
+      "heading": "Pagina non trovata",
+      "body": "La pagina che cerchi non esiste o è stata spostata.",
+      "cta": "Torna alla home"
+    },
+    "product": {
+      "documentTitleSuffix": " — Dolcegel Elite",
+      "documentTitleFallback": "Prodotto — Dolcegel Elite",
+      "loading": "Caricamento…",
+      "notFound": "Prodotto non trovato",
+      "backLink": "Torna a Dolce",
+      "breadcrumbParent": "Dolce →",
+      "priceSuffix": " €",
+      "ingredients": "Ingredienti",
+      "allergens": "Allergeni",
+      "seasonal": "Stagionale",
+      "onOrder": "Su ordinazione",
+      "unavailable": "Non disponibile",
+      "cta": "Chiedi informazioni "
+    }
+  },
+  "admin": {
+    "nav": {
+      "prodotti": "Prodotti",
+      "categorie": "Categorie",
+      "vetrina": "Vetrina"
+    },
+    "loading": "Caricamento…",
+    "errorLoading": "Errore caricamento.",
+    "products": {
+      "name": "Nome",
+      "category": "Categoria",
+      "price": "Prezzo",
+      "status": "Stato"
+    },
+    "categories": {
+      "id": "Id",
+      "name": "Nome",
+      "order": "Ordine",
+      "namePlaceholder": "Nome in vetrina"
+    }
+  }
+}

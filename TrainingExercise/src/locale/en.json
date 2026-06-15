@@ -1,0 +1,356 @@
+{
+  "site": {
+    "nav": {
+      "home": "Home",
+      "chiSiamo": "About Us",
+      "dolce": "Sweets",
+      "salato": "Savoury",
+      "catering": "Catering",
+      "contatti": "Contact",
+      "doveSiamo": "Find Us",
+      "lavoraConNoi": "Work With Us",
+      "menu": "Menu"
+    },
+    "footer": {
+      "tagline": "Artisan pastry and chocolaterie in Potenza. Since 2005.",
+      "navigation": "Navigation",
+      "contatti": "Contact",
+      "address1": "Via dei Pasticceri 12",
+      "address2": "85100 Potenza, Italy",
+      "phone": "+39 0971 123 456",
+      "email": "info@dolcegelelite.it",
+      "orari": "Opening hours",
+      "orariWeek": "Mon – Sat · 7:30 — 20:30",
+      "orariSunday": "Sunday · 8:00 — 13:00",
+      "copyright": "Dolcegel Elite",
+      "location": "Potenza · Italy"
+    },
+    "home": {
+      "documentTitle": "Dolcegel Elite — Artisan Pastry in Potenza",
+      "hero": {
+        "imgAlt": "Single-portion coffee bean with mirror glaze, Dolcegel Elite",
+        "eyebrow": "Pastry · Chocolaterie · Potenza",
+        "body": "Artisan pastry, cake design and catering in Potenza. Since 2005, a workshop dedicated to craft and elegance.",
+        "ctaProducts": "Explore products",
+        "ctaContact": "Contact us",
+        "scroll": "Scroll"
+      },
+      "intro": {
+        "eyebrow": "The experience",
+        "heading1": "Four worlds,",
+        "heading2": "one hand.",
+        "body": "Every creation is born in the workshop, from our hands, every morning.",
+        "cta": "Discover "
+      },
+      "about": {
+        "imgAlt": "The Dolcegel Elite workshop",
+        "eyebrow": "About us · 2005",
+        "heading1": "A passion",
+        "heading2": "turned into a craft.",
+        "body": "Founded in 2005, Dolcegel Elite is an artisan workshop where pastry tradition meets creativity. Every sweet is born from attention to detail, the pursuit of quality and the desire to turn every occasion into a memory to savour.",
+        "sub": "Twenty years of experience, the same passion as day one.",
+        "cta": "Discover our story "
+      },
+      "cakes": {
+        "eyebrow": "Creations",
+        "heading": "Curated selection",
+        "items": {
+          "fondente": {
+            "name": "Dark Chocolate",
+            "desc": "Cocoa mirror glaze."
+          },
+          "ametista": {
+            "name": "Amethyst",
+            "desc": "Sculpted sugar paste."
+          },
+          "tiramira": {
+            "name": "Tiramira",
+            "desc": "A creative reinterpretation."
+          },
+          "pistacchio": {
+            "name": "Pistachio · Raspberry",
+            "desc": "The balance of opposites."
+          },
+          "fruttiDiBosco": {
+            "name": "Mixed Berries",
+            "desc": "Natural seasonal compote."
+          }
+        },
+        "sectionTitle": "Our cakes",
+        "sectionSub": "Cake design",
+        "ctaAll": "View all",
+        "ctaItem": "Discover this creation "
+      },
+      "flavours": {
+        "eyebrow": "Our flavours",
+        "heading": "Combinations",
+        "body": "A palette of flavours that combines, reinvents and personalises.",
+        "note": "Combinations can be personalised on request.",
+        "cta": "Explore all flavours "
+      },
+      "reviews": {
+        "eyebrow": "Words",
+        "heading": "Said about us"
+      },
+      "location": {
+        "eyebrow": "Find us",
+        "city": "Potenza,",
+        "region": "Basilicata.",
+        "address1": "Via dei Pasticceri 12",
+        "address2": "85100 Potenza · Italy",
+        "daysWeek": "Mon – Sat",
+        "hoursWeek": "7:30 — 20:30",
+        "daysSunday": "Sunday",
+        "hoursSunday": "8:00 — 13:00",
+        "cta": "Get directions ",
+        "mapTitle": "Dolcegel Elite map"
+      }
+    },
+    "chiSiamo": {
+      "documentTitle": "About Us — Dolcegel Elite",
+      "eyebrow": "Our story",
+      "heading1": "A passion",
+      "heading2": "turned into a craft.",
+      "body": "Founded in 2005, Dolcegel Elite is an artisan workshop where pastry tradition meets creativity. Every sweet is born from attention to detail, the pursuit of quality and the desire to turn every occasion into a memory to savour.",
+      "sub": "Twenty years of experience, the same passion as day one.",
+      "imgAlt": "The Dolcegel Elite workshop",
+      "origin": {
+        "eyebrow": "The origin",
+        "heading": "A family vocation",
+        "p1": "It all began in a small shop in the centre of Potenza, with an oven, a marble counter and a handed-down recipe. Since then, every morning, the smell of melted butter and caramelised sugar opens the day.",
+        "p2": "We believe pastry is an act of patience: long fermentations, ingredients chosen one by one, waiting. Nothing is rushed, nothing is compromised.",
+        "p3": "Twenty years on, the hands are the same. The care, intact."
+      },
+      "timeline": {
+        "eyebrow": "Timeline",
+        "heading": "Our story",
+        "events": {
+          "2005": {
+            "year": "2005",
+            "title": "Workshop opens",
+            "desc": "Dolcegel Elite is born in Potenza, a family workshop."
+          },
+          "2010": {
+            "year": "2010",
+            "title": "Cake design",
+            "desc": "We open the atelier dedicated to signature cakes."
+          },
+          "2015": {
+            "year": "2015",
+            "title": "Catering & events",
+            "desc": "The service expands to weddings, ceremonies and corporate events."
+          },
+          "2020": {
+            "year": "2020",
+            "title": "Chocolaterie",
+            "desc": "The single-origin chocolate department opens."
+          },
+          "2025": {
+            "year": "2025",
+            "title": "Twenty years",
+            "desc": "Two decades of craftsmanship, an eye to the future."
+          }
+        }
+      },
+      "cta": "Contact us ",
+      "ctaLabHeading": "Would you like to visit the workshop?"
+    },
+    "contatti": {
+      "documentTitle": "Contact — Dolcegel Elite",
+      "eyebrow": "Contact us",
+      "heading": "Let's talk.",
+      "body": "For a bespoke cake, an event, or simply to say hello.",
+      "form": {
+        "name": "Full name",
+        "required": " *",
+        "email": "Email",
+        "phone": "Phone",
+        "occasion": "Occasion",
+        "occasionPlaceholder": "E.g. wedding, birthday...",
+        "message": "Message",
+        "submit": "Send message",
+        "success": "Thank you · we will get back to you soon"
+      },
+      "info": {
+        "emailSocial": "Email & social",
+        "emailAddress": "dolcegelelite@gmail.com",
+        "instagram": "@dolcegelelite",
+        "facebook": "Dolcegel Elite Potenza",
+        "phone": "Phone",
+        "phoneNumber": "+39 0971 123 456",
+        "whatsapp": "WhatsApp",
+        "whatsappCta": "Message us on WhatsApp",
+        "map": "Map"
+      }
+    },
+    "doveSiamo": {
+      "documentTitle": "Find Us — Dolcegel Elite",
+      "eyebrow": "Find us",
+      "city": "Potenza,",
+      "region": "Basilicata.",
+      "mapTitle": "Dolcegel Elite map",
+      "address": {
+        "label": "Address",
+        "line1": "Via dei Pasticceri 12",
+        "line2": "85100 Potenza · Italy"
+      },
+      "phone": {
+        "label": "Phone",
+        "value": "+39 0971 123 456"
+      },
+      "email": {
+        "label": "Email",
+        "value": "info@dolcegelelite.it"
+      },
+      "orari": {
+        "label": "Opening hours",
+        "week": "Mon – Sat · 7:30 — 20:30",
+        "sunday": "Sunday · 8:00 — 13:00",
+        "note": "Closed Monday afternoon in summer."
+      }
+    },
+    "lavoraConNoi": {
+      "documentTitle": "Work With Us — Dolcegel Elite",
+      "eyebrow": "Careers",
+      "heading": "Work with us.",
+      "body": "We are looking for people who share our passion for craftsmanship and attention to detail.",
+      "form": {
+        "name": "Full name",
+        "required": " *",
+        "email": "Email",
+        "phone": "Phone",
+        "cv": "CV (PDF)",
+        "noFile": "No file selected",
+        "upload": "Upload",
+        "message": "Message",
+        "submit": "Submit application",
+        "success": "Thank you · application received"
+      }
+    },
+    "catering": {
+      "documentTitle": "Catering & Events — Dolcegel Elite",
+      "eyebrow": "Catering · Events",
+      "heading1": "Your event,",
+      "heading2": "our signature.",
+      "body": "Weddings, celebrations, corporate events. We take care of every detail, from the buffet to the mise en place, with the same attention as a one-off creation.",
+      "tags": {
+        "matrimoni": "Weddings",
+        "compleanni": "Birthdays",
+        "eventiAziendali": "Corporate events",
+        "cerimonie": "Ceremonies"
+      },
+      "cta": "Request information "
+    },
+    "dolce": {
+      "documentTitle": "Sweets — Dolcegel Elite",
+      "eyebrow": "Section · Sweets",
+      "heading1": "Pastry,",
+      "heading2": "by category.",
+      "body": "Six distinct worlds, one hand. Choose a category to discover each creation."
+    },
+    "dolceCategory": {
+      "documentTitleSuffix": " — Dolcegel Elite",
+      "documentTitleFallback": "Dolcegel Elite",
+      "notFound": "Category not found",
+      "backLink": "Back to Sweets",
+      "breadcrumbParent": "Sweets →",
+      "showcase": "Workshop showcase",
+      "available": "Available now",
+      "availableNote": "Some creations in this line are available in store with updated price and details.",
+      "priceSuffix": " €",
+      "customHeading": "Looking for something bespoke?",
+      "customCta": "Contact us "
+    },
+    "torte": {
+      "documentTitle": "Cakes — Dolcegel Elite",
+      "breadcrumbParent": "Sweets →",
+      "heading1": "Signature cakes,",
+      "heading2": "for every occasion.",
+      "body": "Choose the occasion first: each section gathers dedicated creations. Then browse the proposals and find your cake.",
+      "ctaCreations": "View creations",
+      "flavoursHeading": "For cakes",
+      "flavoursSubheading": "Discover the flavours",
+      "flavoursBody": "A palette of flavours you can combine for your bespoke cakes.",
+      "flavoursCta": "Go to flavours "
+    },
+    "torteCategory": {
+      "documentTitlePrefix": "Cakes ",
+      "documentTitleSuffix": " — Dolcegel Elite",
+      "documentTitleFallback": "Dolcegel Elite",
+      "notFound": "Category not found",
+      "backLink": "Back to cakes",
+      "breadcrumbParent": "Cakes →",
+      "customHeading": "Do you like one of these?",
+      "customBody": "Visit us or get in touch: we will recreate it together, tailored for you.",
+      "customCta": "Contact us ",
+      "flavoursCta": "Choose flavours "
+    },
+    "torteGusti": {
+      "documentTitle": "Cake flavours — Dolcegel Elite",
+      "breadcrumb1": "Sweets →",
+      "breadcrumb2": "Cakes →",
+      "breadcrumb3": "Flavours",
+      "heading": "Our flavours.",
+      "body": "A palette of flavours that combines, reinvents and personalises. Each flavour is designed to be mixed and matched.",
+      "disclaimer": "«The flavours shown represent the most requested combinations. Customisations and different flavours are also available on request.»",
+      "cta": "Request a bespoke flavour "
+    },
+    "salato": {
+      "documentTitle": "Savoury — Dolcegel Elite",
+      "eyebrow": "Section · Savoury",
+      "heading1": "Savoury,",
+      "heading2": "with the same care.",
+      "body": "Basilicata recipes, local ingredients. Choose a category to discover each preparation."
+    },
+    "salatoCategory": {
+      "documentTitleSuffix": " — Dolcegel Elite",
+      "documentTitleFallback": "Dolcegel Elite",
+      "notFound": "Category not found",
+      "backLink": "Back to Savoury",
+      "breadcrumbParent": "Savoury →"
+    },
+    "notFound": {
+      "documentTitle": "404 — Dolcegel Elite",
+      "code": "404",
+      "heading": "Page not found",
+      "body": "The page you are looking for does not exist or has been moved.",
+      "cta": "Back to home"
+    },
+    "product": {
+      "documentTitleSuffix": " — Dolcegel Elite",
+      "documentTitleFallback": "Product — Dolcegel Elite",
+      "loading": "Loading…",
+      "notFound": "Product not found",
+      "backLink": "Back to Sweets",
+      "breadcrumbParent": "Sweets →",
+      "priceSuffix": " €",
+      "ingredients": "Ingredients",
+      "allergens": "Allergens",
+      "seasonal": "Seasonal",
+      "onOrder": "Made to order",
+      "unavailable": "Unavailable",
+      "cta": "Request information "
+    }
+  },
+  "admin": {
+    "nav": {
+      "prodotti": "Products",
+      "categorie": "Categories",
+      "vetrina": "Shop"
+    },
+    "loading": "Loading…",
+    "errorLoading": "Could not load.",
+    "products": {
+      "name": "Name",
+      "category": "Category",
+      "price": "Price",
+      "status": "Status"
+    },
+    "categories": {
+      "id": "Id",
+      "name": "Name",
+      "order": "Order",
+      "namePlaceholder": "Display name"
+    }
+  }
+}

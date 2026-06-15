@@ -1,0 +1,152 @@
+@use '../../styles/settings' as s;
+@use '../../styles/pages' as *;
+
+.hero {
+  padding-top: 10rem;
+  padding-bottom: s.$space-16;
+  background-color: var(--cream);
+}
+
+.heroInner {
+  margin: 0 auto;
+  max-width: 56rem;
+  padding-left: s.$space-6;
+  padding-right: s.$space-6;
+
+  @include s.lg {
+    padding-left: s.$space-10;
+    padding-right: s.$space-10;
+  }
+}
+
+.eyebrow {
+  @include s.eyebrow;
+}
+
+.heading {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(3.75rem, 10vw, 5.5rem);
+  margin-top: s.$space-6;
+  line-height: 0.95;
+  font-weight: 400;
+}
+
+.body {
+  margin-top: s.$space-8;
+  color: color-mix(in srgb, var(--cocoa) 70%, transparent);
+  font-size: 1.125rem;
+  max-width: 36rem;
+  line-height: 1.6;
+}
+
+.formSection {
+  padding-top: s.$space-12;
+  padding-bottom: s.$space-32;
+}
+
+.formInner {
+  margin: 0 auto;
+  max-width: 44rem;
+  padding-left: s.$space-6;
+  padding-right: s.$space-6;
+
+  @include s.lg {
+    padding-left: s.$space-10;
+    padding-right: s.$space-10;
+  }
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: s.$space-8;
+}
+
+.field {
+  display: block;
+}
+
+.fieldLabel {
+  @include s.eyebrow;
+}
+
+.fieldInput {
+  margin-top: s.$space-3;
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--color-border);
+  outline: none;
+  padding: s.$space-3 0;
+  color: var(--cocoa);
+  font-family: s.$font-sans;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+
+  &:focus {
+    border-bottom-color: var(--cocoa);
+  }
+}
+
+.fieldTextarea {
+  margin-top: s.$space-3;
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--color-border);
+  outline: none;
+  padding: s.$space-3 0;
+  color: var(--cocoa);
+  font-family: s.$font-sans;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+  resize: none;
+
+  &:focus {
+    border-bottom-color: var(--cocoa);
+  }
+}
+
+.cvRow {
+  margin-top: s.$space-3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--color-border);
+  padding: s.$space-3 0;
+  transition: border-color 0.3s ease;
+
+  &:focus-within {
+    border-bottom-color: var(--cocoa);
+  }
+}
+
+.cvFilename {
+  font-size: 0.875rem;
+  color: color-mix(in srgb, var(--cocoa) 70%, transparent);
+}
+
+.cvUploadLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: s.$space-2;
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--cocoa);
+  cursor: pointer;
+  transition: color 0.3s ease;
+
+  &:hover {
+    color: var(--cocoa-light);
+  }
+}
+
+.cvInput {
+  display: none;
+}
+
+.submitBtn {
+  @extend .btnPrimary;
+}

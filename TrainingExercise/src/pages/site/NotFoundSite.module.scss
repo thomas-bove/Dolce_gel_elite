@@ -1,0 +1,57 @@
+@use '../../styles/settings' as s;
+
+.page {
+  display: flex;
+  min-height: 60vh;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--background);
+  padding: s.$space-4;
+}
+
+.content {
+  max-width: 28rem;
+  text-align: center;
+}
+
+.code {
+  font-size: 4.5rem;
+  font-weight: 700;
+  color: var(--cocoa);
+  line-height: 1;
+}
+
+.heading {
+  margin-top: s.$space-4;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--cocoa);
+}
+
+.body {
+  margin-top: s.$space-2;
+  font-size: 0.875rem;
+  color: color-mix(in srgb, var(--cocoa) 60%, transparent);
+}
+
+.ctaWrapper {
+  margin-top: s.$space-6;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  background-color: var(--cocoa);
+  padding: s.$space-2 s.$space-4;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #fdfbeb;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    background-color: var(--cocoa-light);
+  }
+}

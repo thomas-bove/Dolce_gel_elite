@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "compilerOptions": {
+    // checks
+    //"allowImportingTsExtensions": true, // allow importing TypeScript files with .ts extension, which is required for type stripping in Node 23+
+    "allowUnreachableCode": false, // forbid unreachable code, helpful for cleaning up dead code
+    "allowUnusedLabels": false, // labels are very rare in JavaScript and typically indicate an attempt to write an object literal
+    "checkJs": true, // enable type checking in JS files
+    "forceConsistentCasingInFileNames": true, // ensures file names have a consistent case
+    "erasableSyntaxOnly": false, // forbid TS-only syntax that cannot be stripped by Node 23+ (disabled for NestJS decorators)
+    "isolatedModules": true, // warn in case of code that can’t be correctly interpreted by a single-file transpilation process
+    "noFallthroughCasesInSwitch": true, // force return, break, or throw in every switch case, or explicit error ignore when expected
+    "noImplicitAny": true, // forbids the usage of implicit any, asking to specify a type explicitly
+    "noImplicitOverride": true, // force any method in a subclass that overrides a method in a superclass to explicitly use the override keyword
+    "noImplicitReturns": true, // forces explicitly returning the expected value in all possible conditional branches
+    "noImplicitThis": true, // raise when this has any type, catching wrong usage of the this
+    "noPropertyAccessFromIndexSignature": true, // prevent accessing undefined fields when keys are also present
+    "noUncheckedIndexedAccess": true, // ensure that indexed access types are checked for undefined values
+    "noUnusedLocals": false, // do not allow unused local variables
+    "noUnusedParameters": false, // do not allow unused parameters in functions
+    "skipLibCheck": true, // skip checking d.ts unless they are used
+    "strict": true, // enable a wide range of type checking behavior that results in stronger guarantees of program correctness
+    "declaration": true, // emit .d.ts types for autocomplete
+
+    // module system and target ES version
+    "allowJs": true, // allow importing JS files as modules
+    "esModuleInterop": true, // enable compatibility with CommonJS modules, allowing default imports from modules with no default export
+    "incremental": true, // enable incremental compilation, building only the changed code
+    "lib": ["ES2023"], // sets of built-in type definitions to be used in the project
+    "module": "NodeNext", // set the module system for the program, NodeNext is recommended for modern Node.js projects
+    "moduleDetection": "force", // consider all files as modules, avoiding 'cannot redeclare block-scoped variable' errors
+    "moduleResolution": "NodeNext", // set the module resolution strategy for the program, NodeNext is recommended for modern Node.js projects
+    "noErrorTruncation": true, // prevent TypeScript from truncating error messages
+    "resolveJsonModule": true, // allow importing JSON files as modules
+    "target": "ES2023", // target JS version, changes which JS features are downleveled and which are left intact
+
+    "experimentalDecorators": true, // enable decorators (@Get, @Controller, ecc.)
+    "emitDecoratorMetadata": true, // enable metadata per dependency injection
+
+    // only if you run transpiled code - omit it when "noEmit": true
+    "outDir": "./dist" // specify output directory for compiled files
+  },
+
+  // sources
+  "include": ["src/**/*.ts"], //["${configDir}/**/*.ts", "${configDir}/**/*.js"],
+  "exclude": [] //["${configDir}/node_modules", "${configDir}/dist"],
+}

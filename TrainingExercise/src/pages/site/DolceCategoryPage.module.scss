@@ -1,0 +1,183 @@
+@use '../../styles/settings' as s;
+@use '../../styles/pages' as *;
+
+.hero {
+  @extend .pageHero;
+}
+.heroInner {
+  @extend .pageHeroInner;
+}
+
+.breadcrumb {
+  @extend .breadcrumb;
+}
+.breadcrumbLink {
+  @extend .breadcrumbLink;
+}
+.breadcrumbSpan {
+  @include s.eyebrow;
+  margin-left: s.$space-2;
+}
+
+.heading {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(3.75rem, 10vw, 8rem);
+  margin-top: s.$space-6;
+  max-width: 48rem;
+  line-height: 0.95;
+  font-weight: 400;
+}
+
+.body {
+  margin-top: s.$space-8;
+  max-width: 42rem;
+  color: color-mix(in srgb, var(--cocoa) 70%, transparent);
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.productsSection {
+  background-color: var(--cream);
+}
+
+.productsInner {
+  margin: 0 auto;
+  max-width: 56rem;
+  padding-left: s.$space-6;
+  padding-right: s.$space-6;
+
+  @include s.lg {
+    padding-left: s.$space-10;
+    padding-right: s.$space-10;
+  }
+}
+
+// ── Vetrina API ───────────────────────────────────────────
+.showcaseSection {
+  padding-top: s.$space-24;
+  padding-bottom: s.$space-24;
+  background-color: color-mix(in srgb, var(--cream-dark) 40%, var(--cream));
+  border-top: 1px solid var(--color-border);
+}
+
+.showcaseInner {
+  @extend .inner;
+}
+
+.showcaseEyebrow {
+  @include s.eyebrow;
+}
+
+.showcaseHeading {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(2.25rem, 4vw, 2.5rem);
+  margin-top: s.$space-4;
+  font-weight: 400;
+}
+
+.showcaseNote {
+  margin-top: s.$space-4;
+  max-width: 36rem;
+  color: color-mix(in srgb, var(--cocoa) 70%, transparent);
+}
+
+.showcaseGrid {
+  margin-top: s.$space-12;
+  display: grid;
+  gap: s.$space-10;
+
+  @include s.sm {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  @include s.lg {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.productCard {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+}
+
+.productCardImg {
+  @include s.img-zoom;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  background-color: var(--card);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+
+  .productCardImgInner {
+    aspect-ratio: 1;
+    overflow: hidden;
+    background-color: var(--cream);
+
+    img {
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+    }
+  }
+}
+
+.productName {
+  font-family: s.$font-serif;
+  font-size: 1.5rem;
+  margin-top: s.$space-4;
+  font-weight: 400;
+}
+
+.productPrice {
+  margin-top: s.$space-2;
+  font-size: 0.875rem;
+  color: color-mix(in srgb, var(--cocoa) 60%, transparent);
+}
+
+// ── CTA custom ────────────────────────────────────────────
+.ctaSection {
+  padding-top: s.$space-24;
+  padding-bottom: s.$space-24;
+  text-align: center;
+  background-color: color-mix(in srgb, var(--cream-dark) 40%, var(--cream));
+}
+
+.ctaHeading {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: 400;
+}
+
+.ctaBtn {
+  @extend .btnPrimary;
+  margin-top: s.$space-8;
+}
+
+// ── Not found ─────────────────────────────────────────────
+.notFound {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: s.$space-10;
+}
+
+.notFoundHeading {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(2.25rem, 5vw, 3rem);
+  font-weight: 400;
+}
+
+.notFoundLink {
+  @include s.link-underline;
+  @include s.eyebrow;
+  display: inline-block;
+  margin-top: s.$space-6;
+  text-decoration: none;
+  color: var(--cocoa-light);
+}

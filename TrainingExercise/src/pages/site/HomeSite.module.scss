@@ -1,0 +1,838 @@
+@use '../../styles/settings' as s;
+@use '../../styles/pages' as *;
+
+// ── Banner featured ───────────────────────────────────────
+.bannerSection {
+  background-color: var(--cream);
+  padding-top: s.$space-16;
+  padding-bottom: s.$space-3;
+
+  @include s.md {
+    padding-top: s.$space-16;
+    padding-bottom: s.$space-5;
+  }
+
+  @include s.lg {
+    padding-top: s.$space-20;
+    padding-bottom: s.$space-6;
+  }
+}
+
+// ── Hero ──────────────────────────────────────────────────
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: 680px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.heroBg {
+  position: absolute;
+  inset: 0;
+  will-change: transform;
+}
+
+.heroBgImg {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.heroBgGrad {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    color-mix(in srgb, var(--cocoa) 85%, transparent),
+    color-mix(in srgb, var(--cocoa) 35%, transparent),
+    color-mix(in srgb, var(--cocoa) 45%, transparent)
+  );
+}
+
+.heroContent {
+  position: relative;
+  z-index: 10;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.heroSpacer {
+  flex: 1;
+}
+
+.heroInner {
+  margin: 0 auto;
+  max-width: s.$bp-2xl;
+  width: 100%;
+  padding-left: s.$space-6;
+  padding-right: s.$space-6;
+  padding-bottom: s.$space-24;
+
+  @include s.lg {
+    padding-left: s.$space-10;
+    padding-right: s.$space-10;
+  }
+}
+
+.heroEyebrow {
+  @include s.eyebrow;
+  color: #ffd129;
+}
+
+.heroH1 {
+  margin-top: s.$space-4;
+  margin-bottom: 0;
+  font-weight: 400;
+  max-width: min(100%, 880px);
+  filter: drop-shadow(0 4px 28px rgba(5, 3, 4, 0.45));
+
+  @include s.md {
+    margin-top: s.$space-6;
+  }
+}
+
+.heroBody {
+  margin-top: s.$space-8;
+  max-width: 36rem;
+  color: color-mix(in srgb, #fdfbeb 90%, transparent);
+  font-size: 1.125rem;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+.heroCtas {
+  margin-top: s.$space-10;
+  display: flex;
+  flex-wrap: wrap;
+  gap: s.$space-4;
+}
+
+.heroCtaPrimary {
+  display: inline-flex;
+  align-items: center;
+  gap: s.$space-3;
+  background-color: var(--cream);
+  color: var(--cocoa);
+  padding: s.$space-4 s.$space-8;
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    background-color: var(--gold);
+  }
+}
+
+.heroCtaIcon {
+  transition: transform 0.3s ease;
+  .heroCtaPrimary:hover & {
+    transform: translateX(4px);
+  }
+}
+
+.heroCtaSecondary {
+  display: inline-flex;
+  align-items: center;
+  gap: s.$space-3;
+  border: 1px solid color-mix(in srgb, #fdfbeb 60%, transparent);
+  color: #fdfbeb;
+  padding: s.$space-4 s.$space-8;
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+
+  &:hover {
+    background-color: var(--cream);
+    color: var(--cocoa);
+  }
+}
+
+.heroScroll {
+  position: absolute;
+  bottom: s.$space-8;
+  left: 50%;
+  transform: translateX(-50%) rotate(90deg);
+  transform-origin: center;
+  color: color-mix(in srgb, #fdfbeb 70%, transparent);
+  font-size: 10px;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+}
+
+// ── Categorie ─────────────────────────────────────────────
+.categoriesSection {
+  padding-top: s.$space-32;
+  padding-bottom: s.$space-32;
+  background-color: var(--cream);
+}
+
+.categoriesInner {
+  @extend .inner;
+}
+
+.categoriesHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: s.$space-6;
+  margin-bottom: s.$space-16;
+}
+
+.categoriesEyebrow {
+  @include s.eyebrow;
+}
+
+.categoriesHeading {
+  font-family: s.$font-serif;
+  font-size: clamp(3rem, 7vw, 4.5rem);
+  margin-top: s.$space-4;
+  max-width: 36rem;
+  font-weight: 400;
+}
+
+.categoriesBody {
+  max-width: 24rem;
+  color: color-mix(in srgb, var(--cocoa) 70%, transparent);
+  line-height: 1.6;
+}
+
+.categoriesGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+
+  @include s.md {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  @include s.lg {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.categoryCard {
+  position: relative;
+  display: block;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background-color: var(--cocoa);
+  transition: opacity 0.7s ease;
+  text-decoration: none;
+
+  &--dim {
+    opacity: 0.5;
+  }
+}
+
+.categoryCardImg {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  transition: transform 1.4s ease-out;
+
+  .categoryCard:hover & {
+    transform: scale(1.1);
+  }
+}
+
+.categoryCardGrad {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    var(--cocoa),
+    color-mix(in srgb, var(--cocoa) 40%, transparent),
+    transparent
+  );
+  opacity: 0.9;
+}
+
+.categoryCardBody {
+  position: absolute;
+  inset: 0;
+  padding: s.$space-8;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  color: #fdfbeb;
+}
+
+.categoryCardNum {
+  font-size: 10px;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  opacity: 0.7;
+}
+
+.categoryCardTitle {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: 3rem;
+  margin-top: s.$space-2;
+  color: #fdfbeb;
+  font-weight: 400;
+}
+
+.categoryCardDesc {
+  margin-top: s.$space-3;
+  font-size: 0.875rem;
+  color: color-mix(in srgb, #fdfbeb 80%, transparent);
+  max-width: 16rem;
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    opacity 0.5s ease,
+    transform 0.5s ease;
+
+  .categoryCard:hover & {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.categoryCardCta {
+  margin-top: s.$space-5;
+  display: inline-flex;
+  align-items: center;
+  gap: s.$space-2;
+  font-size: 10px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+// ── About preview ─────────────────────────────────────────
+.aboutSection {
+  padding-top: s.$space-32;
+  padding-bottom: s.$space-32;
+  background-color: color-mix(in srgb, var(--cream-dark) 40%, var(--cream));
+}
+
+.aboutInner {
+  @extend .inner;
+  display: grid;
+  align-items: center;
+  gap: s.$space-16;
+
+  @include s.lg {
+    grid-template-columns: 7fr 5fr;
+  }
+}
+
+.aboutImg {
+  @include s.img-zoom;
+  aspect-ratio: 5 / 6;
+  overflow: hidden;
+
+  img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+}
+
+.aboutText {
+  display: block;
+}
+
+.aboutEyebrow {
+  @include s.eyebrow;
+}
+
+.aboutHeading {
+  font-family: s.$font-serif;
+  font-size: clamp(3rem, 6vw, 4.5rem);
+  margin-top: s.$space-4;
+  line-height: 1.05;
+  font-weight: 400;
+}
+
+.aboutBody {
+  margin-top: s.$space-8;
+  color: color-mix(in srgb, var(--cocoa) 80%, transparent);
+  line-height: 1.8;
+}
+
+.aboutSub {
+  margin-top: s.$space-6;
+  color: color-mix(in srgb, var(--cocoa) 90%, transparent);
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+.aboutCta {
+  @include s.link-underline;
+  margin-top: s.$space-10;
+  display: inline-flex;
+  align-items: center;
+  gap: s.$space-3;
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--cocoa);
+}
+
+// ── Featured editorial ────────────────────────────────────
+.featuredSection {
+  padding-top: s.$space-32;
+  padding-bottom: s.$space-32;
+  background-color: var(--cream);
+}
+
+.featuredInner {
+  @extend .inner;
+}
+
+.featuredHeader {
+  text-align: center;
+  margin-bottom: s.$space-20;
+}
+
+.featuredEyebrow {
+  @include s.eyebrow;
+}
+
+.featuredHeading {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(3rem, 7vw, 4.5rem);
+  margin-top: s.$space-4;
+  font-weight: 400;
+}
+
+.featuredGrid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: s.$space-4;
+
+  @include s.md {
+    gap: s.$space-6;
+  }
+}
+
+.featuredCell8 {
+  grid-column: span 12;
+  @include s.md {
+    grid-column: span 8;
+  }
+}
+
+.featuredCell4 {
+  grid-column: span 12;
+  @include s.md {
+    grid-column: span 4;
+  }
+}
+
+.featuredCell6 {
+  grid-column: span 6;
+  @include s.md {
+    grid-column: span 4;
+  }
+}
+
+.featureCard {
+  display: block;
+}
+
+.featureCardImgWrap {
+  @include s.img-zoom;
+  overflow: hidden;
+  background-color: var(--cream-dark);
+
+  &--ratio43 {
+    aspect-ratio: 4 / 3;
+  }
+  &--ratio34 {
+    aspect-ratio: 3 / 4;
+  }
+
+  img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+}
+
+.featureCardMeta {
+  margin-top: s.$space-5;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: s.$space-4;
+}
+
+.featureCardTitle {
+  font-family: s.$font-serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+}
+
+.featureCardDesc {
+  font-size: 0.875rem;
+  color: color-mix(in srgb, var(--cocoa) 60%, transparent);
+}
+
+// ── Cakes (sezione scura) ─────────────────────────────────
+.cakesSection {
+  padding-top: s.$space-32;
+  padding-bottom: s.$space-32;
+  background-color: var(--cocoa);
+  color: #fdfbeb;
+}
+
+.cakesInner {
+  @extend .inner;
+}
+
+.cakesHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: s.$space-6;
+  margin-bottom: s.$space-16;
+}
+
+.cakesEyebrow {
+  @extend .eyebrowGold;
+}
+
+.cakesHeading {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(3rem, 7vw, 4.5rem);
+  margin-top: s.$space-4;
+  color: #fdfbeb;
+  font-weight: 400;
+}
+
+.cakesCtaAll {
+  @include s.link-underline;
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--gold);
+  text-decoration: none;
+}
+
+.cakesGrid {
+  display: grid;
+  gap: s.$space-8;
+
+  @include s.md {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.cakeCard {
+  display: block;
+  text-decoration: none;
+}
+
+.cakeCardImg {
+  @include s.img-zoom;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background-color: color-mix(in srgb, #fdfbeb 5%, transparent);
+
+  img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+}
+
+.cakeCardBody {
+  margin-top: s.$space-6;
+}
+
+.cakeCardTitle {
+  font-family: s.$font-serif;
+  font-size: 1.875rem;
+  color: #fdfbeb;
+  font-weight: 400;
+}
+
+.cakeCardDesc {
+  margin-top: s.$space-3;
+  font-size: 0.875rem;
+  color: color-mix(in srgb, #fdfbeb 70%, transparent);
+  line-height: 1.6;
+}
+
+.cakeCardCta {
+  margin-top: s.$space-5;
+  display: inline-flex;
+  align-items: center;
+  gap: s.$space-2;
+  font-size: 10px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+// ── Flavours ──────────────────────────────────────────────
+.flavoursSection {
+  padding-top: s.$space-32;
+  padding-bottom: s.$space-32;
+  background-color: var(--cream);
+}
+
+.flavoursInner {
+  @extend .inner;
+}
+
+.flavoursHeader {
+  text-align: center;
+  max-width: 42rem;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: s.$space-16;
+}
+
+.flavoursEyebrow {
+  @include s.eyebrow;
+}
+
+.flavoursHeading {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(3rem, 7vw, 4.5rem);
+  margin-top: s.$space-4;
+  font-weight: 400;
+}
+
+.flavoursBody {
+  margin-top: s.$space-6;
+  color: color-mix(in srgb, var(--cocoa) 70%, transparent);
+}
+
+.flavoursGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: s.$space-4;
+
+  @include s.md {
+    grid-template-columns: repeat(3, 1fr);
+    gap: s.$space-6;
+  }
+
+  @include s.lg {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+.flavourItem {
+  display: block;
+}
+
+.flavourImg {
+  @include s.img-zoom;
+  aspect-ratio: 1;
+  overflow: hidden;
+
+  img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+  }
+}
+
+.flavourName {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: 1.25rem;
+  margin-top: s.$space-4;
+  font-weight: 400;
+}
+
+.flavoursFooter {
+  margin-top: s.$space-16;
+  text-align: center;
+}
+
+.flavoursNote {
+  font-size: 0.875rem;
+  color: color-mix(in srgb, var(--cocoa) 60%, transparent);
+  font-style: italic;
+  max-width: 28rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.flavoursCta {
+  @include s.link-underline;
+  margin-top: s.$space-8;
+  display: inline-flex;
+  align-items: center;
+  gap: s.$space-3;
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--cocoa);
+}
+
+// ── Reviews ───────────────────────────────────────────────
+.reviewsSection {
+  padding-top: s.$space-32;
+  padding-bottom: s.$space-32;
+  background-color: var(--cocoa);
+  color: #fdfbeb;
+}
+
+.reviewsInner {
+  @extend .inner;
+}
+
+.reviewsHeader {
+  text-align: center;
+  margin-bottom: s.$space-20;
+}
+
+.reviewsEyebrow {
+  @include s.eyebrow;
+  color: color-mix(in srgb, #fdfbeb 55%, transparent);
+}
+
+.reviewsHeading {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(3rem, 6vw, 4.5rem);
+  margin-top: s.$space-4;
+  color: #fdfbeb;
+  font-weight: 400;
+}
+
+.reviewsGrid {
+  display: grid;
+  gap: s.$space-20 s.$space-16;
+  max-width: 64rem;
+  margin-left: auto;
+  margin-right: auto;
+
+  @include s.md {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.reviewFigure {
+  margin: 0;
+}
+
+.reviewQuote {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(1.5rem, 3vw, 1.875rem);
+  line-height: 1.3;
+  color: color-mix(in srgb, #fdfbeb 95%, transparent);
+  font-weight: 400;
+}
+
+.reviewCaption {
+  margin-top: s.$space-6;
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, #fdfbeb 50%, transparent);
+}
+
+// ── Location ──────────────────────────────────────────────
+.locationSection {
+  padding-top: s.$space-32;
+  padding-bottom: s.$space-32;
+  background-color: color-mix(in srgb, var(--cream-dark) 40%, var(--cream));
+}
+
+.locationInner {
+  @extend .inner;
+  display: grid;
+  align-items: center;
+  gap: s.$space-12;
+
+  @include s.lg {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.locationEyebrow {
+  @include s.eyebrow;
+}
+
+.locationHeading {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(3rem, 6vw, 4.5rem);
+  margin-top: s.$space-4;
+  font-weight: 400;
+}
+
+.locationInfo {
+  margin-top: s.$space-10;
+  display: flex;
+  flex-direction: column;
+  gap: s.$space-6;
+  color: color-mix(in srgb, var(--cocoa) 80%, transparent);
+}
+
+.locationRow {
+  display: flex;
+  gap: s.$space-4;
+}
+
+.locationIcon {
+  margin-top: 0.25rem;
+  color: var(--cocoa-light);
+  flex-shrink: 0;
+}
+
+.locationLabel {
+  font-weight: 500;
+  color: var(--cocoa);
+}
+
+.locationText {
+  font-size: 0.875rem;
+}
+
+.locationTextMt {
+  margin-top: s.$space-3;
+}
+
+.locationCta {
+  @include s.link-underline;
+  margin-top: s.$space-10;
+  display: inline-flex;
+  align-items: center;
+  gap: s.$space-3;
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--cocoa);
+}
+
+.locationMap {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: var(--cream-dark);
+  border: 1px solid var(--color-border);
+
+  iframe {
+    height: 100%;
+    width: 100%;
+    filter: grayscale(1) contrast(1.1);
+  }
+}

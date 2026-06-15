@@ -1,0 +1,177 @@
+@use '../../styles/settings' as s;
+@use '../../styles/pages' as *;
+
+// ── Not found ─────────────────────────────────────────────
+.notFound {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: s.$space-10;
+}
+
+.notFoundHeading {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(2.25rem, 5vw, 3rem);
+  font-weight: 400;
+}
+
+.notFoundLink {
+  @include s.link-underline;
+  @include s.eyebrow;
+  display: inline-block;
+  margin-top: s.$space-6;
+  text-decoration: none;
+  color: var(--cocoa-light);
+}
+
+// ── Hero immagine ─────────────────────────────────────────
+.heroSection {
+  padding-top: 8rem;
+}
+
+.heroImgWrapper {
+  position: relative;
+  height: 70vh;
+  min-height: 520px;
+  overflow: hidden;
+}
+
+.heroImg {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.heroImgGrad {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    color-mix(in srgb, var(--cocoa) 80%, transparent),
+    transparent
+  );
+}
+
+.heroOverlay {
+  position: absolute;
+  bottom: 0;
+  inset-inline: 0;
+  padding: s.$space-10 s.$space-10;
+  color: #fdfbeb;
+
+  @include s.lg {
+    padding: s.$space-16 s.$space-16;
+  }
+}
+
+.breadcrumb {
+  @extend .breadcrumb;
+}
+
+.breadcrumbLinkGold {
+  @include s.link-underline;
+  @include s.eyebrow;
+  text-decoration: none;
+  color: var(--gold);
+}
+
+.breadcrumbSpan {
+  @include s.eyebrow;
+  margin-left: s.$space-2;
+  color: color-mix(in srgb, #fdfbeb 80%, transparent);
+}
+
+.heroHeading {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(3.75rem, 14vw, 9rem);
+  margin-top: s.$space-3;
+  color: #fdfbeb;
+  font-weight: 400;
+  line-height: 0.95;
+}
+
+.heroDesc {
+  margin-top: s.$space-6;
+  max-width: 36rem;
+  color: color-mix(in srgb, #fdfbeb 85%, transparent);
+  font-size: 1.125rem;
+}
+
+// ── Gallery cakes ─────────────────────────────────────────
+.cakesSection {
+  background-color: var(--cream);
+}
+
+.cakesInner {
+  margin: 0 auto;
+  max-width: 72rem;
+  padding-left: s.$space-6;
+  padding-right: s.$space-6;
+
+  @include s.lg {
+    padding-left: s.$space-10;
+    padding-right: s.$space-10;
+  }
+}
+
+// ── CTA ───────────────────────────────────────────────────
+.ctaSection {
+  padding-top: s.$space-24;
+  padding-bottom: s.$space-24;
+  text-align: center;
+  background-color: color-mix(in srgb, var(--cream-dark) 40%, var(--cream));
+}
+
+.ctaHeading {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(2.25rem, 5vw, 3rem);
+  font-weight: 400;
+}
+
+.ctaBody {
+  margin-top: s.$space-4;
+  color: color-mix(in srgb, var(--cocoa) 70%, transparent);
+  max-width: 28rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.ctaButtons {
+  margin-top: s.$space-10;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: s.$space-4;
+}
+
+.ctaBtnPrimary {
+  @extend .btnPrimary;
+}
+
+.ctaBtnOutline {
+  display: inline-flex;
+  align-items: center;
+  gap: s.$space-3;
+  border: 1px solid var(--cocoa);
+  color: var(--cocoa);
+  padding: s.$space-4 s.$space-8;
+  font-size: 11px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+
+  &:hover {
+    background-color: var(--cocoa);
+    color: #fdfbeb;
+  }
+}

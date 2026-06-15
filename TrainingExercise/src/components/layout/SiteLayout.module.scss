@@ -1,0 +1,319 @@
+@use '../../styles/settings' as s;
+
+// ── Layout shell ──────────────────────────────────────────
+.shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--background);
+}
+
+.main {
+  flex: 1;
+}
+
+// ── Header ────────────────────────────────────────────────
+.header {
+  position: fixed;
+  inset-inline: 0;
+  top: 0;
+  z-index: 50;
+  transition: all 0.5s ease;
+  border-bottom: 1px solid transparent;
+  background-color: transparent;
+
+  &--scrolled {
+    background-color: color-mix(in srgb, var(--cream) 95%, transparent);
+    backdrop-filter: blur(12px);
+    border-bottom-color: color-mix(in srgb, var(--border) 60%, transparent);
+  }
+}
+
+.headerInner {
+  margin: 0 auto;
+  max-width: s.$bp-2xl;
+  padding-left: s.$space-6;
+  padding-right: s.$space-6;
+  height: 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  @include s.lg {
+    padding-left: s.$space-10;
+    padding-right: s.$space-10;
+  }
+}
+
+// ── Wordmark link ─────────────────────────────────────────
+.wordmarkLink {
+  display: inline-block;
+  line-height: 1;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+
+  &:hover {
+    opacity: 0.9;
+  }
+}
+
+// ── Nav desktop primaria ──────────────────────────────────
+.navPrimary {
+  display: none;
+  align-items: center;
+  gap: s.$space-8;
+
+  @include s.lg {
+    display: flex;
+  }
+}
+
+.navLink {
+  @include s.link-underline;
+  font-size: 12px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  text-decoration: none;
+  color: color-mix(in srgb, var(--cocoa) 80%, transparent);
+
+  &:hover {
+    color: var(--cocoa);
+  }
+
+  &--active {
+    color: var(--cocoa);
+  }
+
+  &--onDark {
+    color: color-mix(in srgb, #fdfbeb 75%, transparent);
+    &:hover {
+      color: #fdfbeb;
+    }
+  }
+
+  &--onDark#{&}--active {
+    color: #fdfbeb;
+  }
+}
+
+// ── Nav desktop secondaria + lang switcher ────────────────
+.navSecondary {
+  display: none;
+  align-items: center;
+  gap: s.$space-6;
+
+  @include s.lg {
+    display: flex;
+  }
+}
+
+.navDivider {
+  color: color-mix(in srgb, var(--cocoa) 20%, transparent);
+  font-size: 14px;
+  line-height: 1;
+
+  &--onDark {
+    color: color-mix(in srgb, #fdfbeb 20%, transparent);
+  }
+}
+
+// ── Lang switcher ─────────────────────────────────────────
+.langSwitcher {
+  display: flex;
+  align-items: center;
+  gap: s.$space-2;
+}
+
+.langBtn {
+  font-size: 12px;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  color: color-mix(in srgb, var(--cocoa) 50%, transparent);
+
+  &:hover {
+    color: var(--cocoa);
+  }
+
+  &--active {
+    color: var(--cocoa);
+    font-weight: 700;
+  }
+
+  &--onDark {
+    color: color-mix(in srgb, #fdfbeb 60%, transparent);
+    &:hover {
+      color: #fdfbeb;
+    }
+  }
+
+  &--onDark#{&}--active {
+    color: #fdfbeb;
+    font-weight: 700;
+  }
+}
+
+.langDot {
+  color: color-mix(in srgb, var(--cocoa) 30%, transparent);
+  font-size: 12px;
+
+  &--onDark {
+    color: color-mix(in srgb, #fdfbeb 30%, transparent);
+  }
+}
+
+// ── Menu burger mobile ────────────────────────────────────
+.menuBtn {
+  display: flex;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  color: var(--cocoa);
+
+  &--onDark {
+    color: #fdfbeb;
+  }
+
+  @include s.lg {
+    display: none;
+  }
+}
+
+// ── Drawer mobile ─────────────────────────────────────────
+.mobileDrawer {
+  background-color: var(--cream);
+  border-top: 1px solid var(--border);
+
+  @include s.lg {
+    display: none;
+  }
+}
+
+.mobileNav {
+  display: flex;
+  flex-direction: column;
+  padding: s.$space-6 s.$space-6 s.$space-8;
+  gap: s.$space-5;
+}
+
+.mobileNavLink {
+  font-family: s.$font-serif;
+  font-size: 1.5rem;
+  color: var(--cocoa);
+  text-decoration: none;
+}
+
+.mobileLangRow {
+  padding-top: s.$space-4;
+  border-top: 1px solid color-mix(in srgb, var(--border) 40%, transparent);
+}
+
+// ── Footer ────────────────────────────────────────────────
+.footer {
+  margin-top: s.$space-32;
+  background-color: var(--cocoa);
+  color: #fdfbeb;
+}
+
+.footerGrid {
+  margin: 0 auto;
+  max-width: s.$bp-2xl;
+  padding: s.$space-6 s.$space-6 s.$space-8;
+  display: grid;
+  gap: s.$space-12;
+
+  @include s.md {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  @include s.lg {
+    padding-left: s.$space-10;
+    padding-right: s.$space-10;
+    padding-top: s.$space-20;
+    padding-bottom: s.$space-20;
+  }
+}
+
+.footerTagline {
+  margin-top: s.$space-6;
+  font-size: 0.875rem;
+  color: color-mix(in srgb, #fdfbeb 90%, transparent);
+  max-width: 18rem;
+  line-height: 1.6;
+}
+
+.footerColHeading {
+  margin-bottom: s.$space-5;
+  font-family: s.$font-sans;
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.32em;
+  color: color-mix(in srgb, #fdfbeb 90%, transparent);
+}
+
+.footerNavList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: s.$space-3;
+  font-size: 0.875rem;
+}
+
+.footerNavLink {
+  color: color-mix(in srgb, #fdfbeb 95%, transparent);
+  text-decoration: none;
+  transition: color 0.3s ease;
+
+  &:hover {
+    color: var(--gold);
+  }
+}
+
+.footerInfoList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: s.$space-3;
+  font-size: 0.875rem;
+  color: color-mix(in srgb, #fdfbeb 95%, transparent);
+}
+
+.footerBottom {
+  border-top: 1px solid color-mix(in srgb, #fdfbeb 20%, transparent);
+}
+
+.footerBottomInner {
+  margin: 0 auto;
+  max-width: s.$bp-2xl;
+  padding: s.$space-6 s.$space-6;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: s.$space-3;
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, #fdfbeb 70%, transparent);
+
+  @include s.sm {
+    flex-direction: row;
+  }
+
+  @include s.lg {
+    padding-left: s.$space-10;
+    padding-right: s.$space-10;
+  }
+}

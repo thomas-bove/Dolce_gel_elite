@@ -1,0 +1,99 @@
+@use '../../styles/settings' as s;
+@use '../../styles/pages' as *;
+
+.hero {
+  padding-top: 10rem;
+  padding-bottom: s.$space-16;
+  background-color: var(--cream);
+}
+
+.heroInner {
+  @extend .innerNarrow;
+}
+
+.eyebrow {
+  @include s.eyebrow;
+}
+
+.heading {
+  font-family: s.$font-serif;
+  font-style: italic;
+  font-size: clamp(3.75rem, 10vw, 8rem);
+  margin-top: s.$space-6;
+  line-height: 0.95;
+  font-weight: 400;
+}
+
+// ── Mappa ─────────────────────────────────────────────────
+.mapSection {
+  padding-bottom: s.$space-16;
+}
+
+.mapInner {
+  @extend .inner;
+}
+
+.mapFrame {
+  margin: 0 auto;
+  max-width: 28rem;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+
+  iframe {
+    height: 100%;
+    width: 100%;
+    filter: grayscale(1);
+  }
+}
+
+// ── Info grid ─────────────────────────────────────────────
+.infoSection {
+  padding-top: s.$space-16;
+  padding-bottom: s.$space-16;
+}
+
+.infoInner {
+  @extend .innerNarrow;
+  display: grid;
+  gap: s.$space-12;
+
+  @include s.md {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.infoGroup {
+  display: flex;
+  flex-direction: column;
+  gap: s.$space-6;
+}
+
+// ── Info row ──────────────────────────────────────────────
+.row {
+  display: flex;
+  gap: s.$space-5;
+  border-top: 1px solid var(--color-border);
+  padding-top: s.$space-6;
+}
+
+.rowIcon {
+  color: var(--cocoa-light);
+  margin-top: 0.125rem;
+  flex-shrink: 0;
+}
+
+.rowLabel {
+  @include s.eyebrow;
+}
+
+.rowBody {
+  margin-top: s.$space-3;
+  color: var(--cocoa);
+  line-height: 1.6;
+}
+
+.rowNote {
+  color: color-mix(in srgb, var(--cocoa) 60%, transparent);
+  font-size: 0.875rem;
+}
